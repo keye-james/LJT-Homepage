@@ -1,0 +1,13 @@
+---
+title: "C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models"
+collection: publications
+category: conferences
+permalink: /publication/2023-11-01-ceval-chinese-evaluation-suite
+excerpt: 'A NeurIPS 2023 paper introducing C-Eval, a multi-level multi-discipline Chinese evaluation suite for foundation models.'
+date: 2023-11-01
+venue: 'NeurIPS 2023'
+authors: 'Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, Junteng Liu, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He'
+bibtexurl: '
+paperurl: '
+citation: 'Huang, Y., Bai, Y., Zhu, Z., Zhang, J., Zhang, J., Su, T., Liu, J., Lv, C., Zhang, Y., Lei, J., Fu, Y., Sun, M., He, J. (2023). \u0026quot;C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models.\u0026quot; <i>NeurIPS 2023</i>.\n---
+This NeurIPS 2023 paper introduces C-Eval, a multi-level multi-discipline Chinese evaluation suite for foundation models.
